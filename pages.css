@@ -123,3 +123,13 @@ div.about-body p { margin: 0 0 18px; }
   .site-nav a { margin-left: 0; }
 }
 .article-figure-full img { max-height: none; object-fit: contain; }
+
+/* Affiliate product cards (Journal) */
+.page ul.shop-grid { list-style: none; padding: 0; margin: 24px 0 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+.page .shop-card a { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--border); background: var(--bg-alt); color: var(--text); border-bottom: 1px solid var(--border); transition: border-color .2s; }
+.page .shop-card a:hover { border-color: var(--music); }
+.page .shop-card img { display: block; width: 100%; height: auto; }
+.shop-cat { font-family: var(--font-label); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); padding: 16px 16px 4px; }
+.shop-name { font-weight: 600; font-size: 1.05rem; padding: 0 16px 6px; }
+.shop-desc { color: #cfced0; font-size: .95rem; padding: 0 16px 16px; flex: 1; }
+.shop-btn { margin: 0 16px 16px; padding: 10px 14px; text-align: center; background: var(--music); color: #fff; font-weight: 600; font-size: .95rem; }
